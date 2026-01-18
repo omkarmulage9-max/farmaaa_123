@@ -1,0 +1,8 @@
+{
+  "name": "FarMaa - Fresh & Organic Grocery Delivery",
+  "description": "A comprehensive Zepto-like grocery delivery application featuring high-speed ordering, real-time order tracking, manager analytics, and delivery partner dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
